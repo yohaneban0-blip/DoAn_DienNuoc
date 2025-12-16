@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="?android:attr/selectableItemBackground"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="8dp">
+
+    <!-- Cột Tháng -->
+    <TextView
+        android:id="@+id/tvMonth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="Tháng 1"
+        android:textSize="14sp"
+        android:paddingStart="4dp" />
+
+    <!-- Cột Tiền điện -->
+    <TextView
+        android:id="@+id/tvElectricity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="0 đ"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:paddingEnd="4dp" />
+
+    <!-- Cột Tiền nước -->
+    <TextView
+        android:id="@+id/tvWater"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="0 đ"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:paddingEnd="4dp" />
+
+    <!-- Cột Tổng tiền -->
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="0 đ"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#E91E63"
+        android:gravity="end"
+        android:paddingEnd="4dp" />
+
+    <!-- Cột Trạng thái -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Chưa trả"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="2dp"
+        android:background="@drawable/bg_status_pending"
+        android:textColor="#FFFFFF"
+        android:layout_marginStart="4dp" />
+
+</LinearLayout>
